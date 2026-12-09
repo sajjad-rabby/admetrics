@@ -1,0 +1,31 @@
+Day,Campaign,Ad group,Cost,Impressions,Clicks,Conversions,Conv value,Network
+2026-01-01,Skincare - Brand Search,Brand Terms,86.30,981,211,5,480.00,Google Search
+2026-01-01,Skincare - PMax,Products,322.80,26032,1250,12,984.00,Google Shopping
+2026-01-01,Skincare - Display Prospecting,Interest,99.70,31156,280,1,73.00,Google Display
+2026-01-02,Skincare - Brand Search,Brand Terms,88.40,1005,216,5,480.00,Google Search
+2026-01-02,Skincare - PMax,Products,333.20,26486,1271,12,984.00,Google Shopping
+2026-01-02,Skincare - Display Prospecting,Interest,103.10,32219,290,1,73.00,Google Display
+2026-01-03,Skincare - Brand Search,Brand Terms,90.50,1028,221,5,480.00,Google Search
+2026-01-03,Skincare - PMax,Products,343.60,26928,1293,12,984.00,Google Shopping
+2026-01-03,Skincare - Display Prospecting,Interest,106.50,33281,300,1,73.00,Google Display
+2026-01-04,Skincare - Brand Search,Brand Terms,92.60,1052,226,5,480.00,Google Search
+2026-01-04,Skincare - PMax,Products,354.00,27357,1313,12,984.00,Google Shopping
+2026-01-04,Skincare - Display Prospecting,Interest,109.90,34344,309,1,73.00,Google Display
+2026-01-05,Skincare - Brand Search,Brand Terms,94.70,1076,231,5,480.00,Google Search
+2026-01-05,Skincare - PMax,Products,364.40,27774,1333,12,984.00,Google Shopping
+2026-01-05,Skincare - Display Prospecting,Interest,113.30,35406,319,1,73.00,Google Display
+2026-01-06,Skincare - Brand Search,Brand Terms,96.80,1100,236,5,480.00,Google Search
+2026-01-06,Skincare - PMax,Products,374.80,28180,1353,12,984.00,Google Shopping
+2026-01-06,Skincare - Display Prospecting,Interest,116.70,36469,328,1,73.00,Google Display
+2026-01-07,Skincare - Brand Search,Brand Terms,98.90,1124,242,5,480.00,Google Search
+2026-01-07,Skincare - PMax,Products,385.20,28576,1372,13,1066.00,Google Shopping
+2026-01-07,Skincare - Display Prospecting,Interest,120.10,37531,338,1,73.00,Google Display
+2026-01-08,Skincare - Brand Search,Brand Terms,101.00,1148,247,5,480.00,Google Search
+2026-01-08,Skincare - PMax,Products,395.60,28960,1390,13,1066.00,Google Shopping
+2026-01-08,Skincare - Display Prospecting,Interest,123.50,38594,347,1,73.00,Google Display
+2026-01-09,Skincare - Brand Search,Brand Terms,103.10,1172,252,6,576.00,Google Search
+2026-01-09,Skincare - PMax,Products,406.00,29335,1408,13,1066.00,Google Shopping
+2026-01-09,Skincare - Display Prospecting,Interest,126.90,39656,357,1,73.00,Google Display
+2026-01-10,Skincare - Brand Search,Brand Terms,105.20,1195,257,6,576.00,Google Search
+2026-01-10,Skincare - PMax,Products,416.40,29700,1426,13,1066.00,Google Shopping
+2026-01-10,Skincare - Display Prospecting,Interest,130.30,40719,366,2,146.00,Google Display

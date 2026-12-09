@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "admetrics"
+version = "1.0.0"
+description = "Blended paid-media analytics for Meta and Google Ads exports. ROAS, CPA, CAC, pacing and creative fatigue from CSV in, Markdown and HTML out. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sajjad Rabby" }]
+keywords = [
+    "advertising",
+    "meta-ads",
+    "google-ads",
+    "roas",
+    "cpa",
+    "cac",
+    "attribution",
+    "marketing-analytics",
+    "attribution-reporting",
+    "performance-marketing",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+admetrics = "admetrics.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sajjad-rabby/admetrics"
+Repository = "https://github.com/sajjad-rabby/admetrics"
+Issues = "https://github.com/sajjad-rabby/admetrics/issues"
+
+[tool.setuptools.packages.find]
+include = ["admetrics*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
