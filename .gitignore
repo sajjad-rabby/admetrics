@@ -37,3 +37,7 @@ out/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Generated demo artifacts
+examples/demo-dashboard.html
+examples/demo-report.md
